@@ -1,5 +1,7 @@
 # Meeting Notes SaaS
 
+[![CI](https://github.com/affanalam2002/meeting-notes-saas/actions/workflows/ci.yml/badge.svg)](https://github.com/affanalam2002/meeting-notes-saas/actions/workflows/ci.yml)
+
 Upload a meeting recording, get back structured notes: one-paragraph summary, topics discussed, action items (with assignees), and decisions made. Transcription runs locally via Whisper; summarization runs through Claude with structured tool-use output so you always get valid JSON back — never prose that has to be parsed.
 
 Built to demonstrate a complete production-style full-stack app: background processing, relational state with a proper ORM, typed API contracts, and a clean React front end.

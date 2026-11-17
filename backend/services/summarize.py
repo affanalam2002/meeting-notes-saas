@@ -68,7 +68,7 @@ class Summarizer(Protocol):
 class ClaudeSummarizer:
     def __init__(self, client: Anthropic | None = None, model: str | None = None) -> None:
         self.client = client or Anthropic(api_key=os.environ.get("ANTHROPIC_API_KEY"))
-        self.model = model or os.environ.get("CLAUDE_MODEL", "claude-sonnet-4-6")
+        self.model = model or os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
 
     def summarize(self, transcript: str) -> MeetingSummary:
         response = self.client.messages.create(
